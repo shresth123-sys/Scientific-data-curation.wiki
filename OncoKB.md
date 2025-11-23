@@ -1,0 +1,2 @@
+OncoKB is a precision oncology knowledge base developed by Memorial Sloan Kettering Cancer Center (MSKCC).
+It provides clinically actionable information about cancer genes and mutations, helping identify which genetic alterations can guide therapy selection.
